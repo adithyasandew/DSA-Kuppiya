@@ -86,24 +86,6 @@ public class StudentList {
     }
 
     // Delete last node
-public class Main {
-    public static void main(String[] args) {
-        StudentList l = new StudentList();
-        l.insert(10);
-        l.insert(20);
-        l.insert(30);
-        l.insert(40);
-      
-    
-        l.traverse();
-
-        l.delete(60);
-
-        l.traverse();
-
-    }
-}
-
     public void deleteFromEnd() {
 
         // Check empty list
